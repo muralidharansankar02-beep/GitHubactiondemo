@@ -1,0 +1,14 @@
+name: Hello World Workflow
+
+on: [push] # Triggers the workflow on every push to the repository
+
+jobs:
+  build:
+    runs-on: ubuntu-latest # Specifies the operating system for the runner
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4 # Checks out your repository so the workflow can access it
+
+    - name: Print Hello World
+      run: echo "Hello World!" # Executes a shell command to print "Hello World!"
